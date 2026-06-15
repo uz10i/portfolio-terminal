@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.flakes/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+*.db
+price_cache.json
+
+# Node
+node_modules/
+dist-ssr/
+*.local
+.pnpm-debug.log*
+
+# Vite
+.vite/
+
+# OS
+.DS_Store
+Thumbs.db

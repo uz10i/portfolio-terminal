@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #fdf8e8;
+  --color-gold-100: #f9edc4;
+  --color-gold-200: #f3d98a;
+  --color-gold-300: #e8bf4a;
+  --color-gold-400: #d4a520;
+  --color-gold-500: #b8860b;
+  --color-gold-600: #996f09;
+  --color-gold-700: #7a5807;
+  --color-gold-800: #5c4205;
+  --color-gold-900: #3d2c03;
+
+  --color-surface: #1a1a1f;
+  --color-surface-elevated: #222228;
+  --color-surface-hover: #2a2a30;
+  --color-border: #333338;
+  --color-text-primary: #f0f0f0;
+  --color-text-secondary: #a0a0a8;
+  --color-text-muted: #6a6a72;
+  --color-accent: #d4a520;
+  --color-accent-hover: #e8bf4a;
+  --color-positive: #22c55e;
+  --color-negative: #ef4444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #0d0d11;
+  color: #f0f0f0;
+  min-height: 100vh;
+}
+
+.font-serif {
+  font-family: 'Fraunces', 'Georgia', serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141418;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333338;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #d4a520;
+}
